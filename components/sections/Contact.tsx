@@ -5,7 +5,6 @@ import { Check, Copy, Linkedin, Mail, MapPin } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
-import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { fadeInUp } from "@/lib/animations";
 import { siteConfig } from "@/lib/data";
@@ -52,8 +51,8 @@ export function Contact() {
       <SectionHeading
         index="05"
         label="Contact"
-        title="Let's build something great"
-        description="Have a project in mind or just want to say hello? I'd love to hear from you."
+        title="Let&apos;s build something great"
+        description="Have a project in mind or just want to say hello? I&apos;d love to hear from you."
         align="center"
         variant="stamp"
       />
@@ -79,14 +78,14 @@ export function Contact() {
             </p>
 
             <p className="mt-4 text-base leading-relaxed text-muted">
-              I'm currently available for new projects and partnerships. 
-              Let's create something amazing together. I typically respond 
+              I&apos;m currently available for new projects and partnerships. 
+              Let&apos;s create something amazing together. I typically respond 
               within 24 hours.
             </p>
 
             <p className="mt-4 text-base leading-relaxed text-muted">
               My expertise includes full-stack development, UI/UX design,
-              and technical consulting. I've worked with startups and 
+              and technical consulting. I&apos;ve worked with startups and 
               established companies to deliver high-quality solutions.
             </p>
 
@@ -150,7 +149,7 @@ export function Contact() {
             <div className="mt-8 pt-6 border-t border-border">
               <p className="text-sm text-muted">
                 <strong className="text-foreground">Prefer a quick call?</strong> Send me an email 
-                and I'll schedule a time that works for you.
+                and I&apos;ll schedule a time that works for you.
               </p>
               <p className="mt-2 text-xs text-muted">
                 Open for: Full-time positions • Freelance projects • Technical consulting • Speaking engagements
