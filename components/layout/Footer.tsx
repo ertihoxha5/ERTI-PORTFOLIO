@@ -38,7 +38,7 @@ export function Footer() {
                 EH
               </p>
               <p className="-mt-2 text-base font-medium text-foreground">
-                Crafted with care in Pristina, Kosovo
+                Crafted with care in Prishtina, Kosovo
               </p>
               <p className="mt-1.5 font-mono text-sm text-muted">
                 © {year} {siteConfig.name}

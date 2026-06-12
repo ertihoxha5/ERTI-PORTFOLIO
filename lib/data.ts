@@ -13,11 +13,11 @@ export const siteConfig = {
   title: "Erti Hoxha — Founder & Full-Stack Developer",
   description:
     "Founder of MokaFlux, full-stack developer, and Computer Science & Engineering student at UBT in Pristina, Kosovo. Building real products that solve real problems.",
-  email: "erti.hoxha@example.com",
+  email: "ertihoxha874@gmail.com",
   location: "Pristina, Kosovo",
   tagline: "Founder · Full-Stack Developer · Student",
-  github: "https://github.com/ertihoxha",
-  linkedin: "https://linkedin.com/in/ertihoxha",
+  github: "https://github.com/ertihoxha5",
+  linkedin: "https://www.linkedin.com/in/erti-hoxha-0b8726281/",
   cvPath: "/cv/erti-hoxha-cv.pdf",
   photoPath: "/photos/erti-hoxha.png",
 };
@@ -59,7 +59,7 @@ export const socialLinks: SocialLink[] = [
 export const stats: Stat[] = [
   { label: "Projects Built", value: "15+", icon: "layers" },
   { label: "Years Building", value: "3+", icon: "code" },
-  { label: "Based in", value: "Pristina, Kosovo", icon: "map-pin" },
+  { label: "Based in", value: "Prishtina, Kosovo", icon: "map-pin" },
   { label: "Education", value: "UBT Student", icon: "graduation-cap" },
 ];
 

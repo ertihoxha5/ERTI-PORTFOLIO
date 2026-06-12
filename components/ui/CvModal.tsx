@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { Download, FileText, X } from "lucide-react";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "./Button";
 import { scaleIn } from "@/lib/animations";
 import { siteConfig } from "@/lib/data";
@@ -13,14 +13,35 @@ interface CvModalProps {
 }
 
 export function CvModal({ open, onClose }: CvModalProps) {
+  const [fileExists, setFileExists] = useState(true);
+  const [isChecking, setIsChecking] = useState(false);
+
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
+    
     if (open) {
       document.addEventListener("keydown", handleEscape);
       document.body.style.overflow = "hidden";
+      
+      // Check if file exists when modal opens
+      setIsChecking(true);
+      console.log("Checking for CV at path:", siteConfig.cvPath);
+      
+      fetch(siteConfig.cvPath, { method: 'HEAD' })
+        .then(res => {
+          console.log("File exists status:", res.ok, "Status code:", res.status);
+          setFileExists(res.ok);
+          setIsChecking(false);
+        })
+        .catch((error) => {
+          console.error("Error checking CV file:", error);
+          setFileExists(false);
+          setIsChecking(false);
+        });
     }
+    
     return () => {
       document.removeEventListener("keydown", handleEscape);
       document.body.style.overflow = "";
@@ -28,10 +49,23 @@ export function CvModal({ open, onClose }: CvModalProps) {
   }, [open, onClose]);
 
   const handleDownload = () => {
-    const link = document.createElement("a");
-    link.href = siteConfig.cvPath;
-    link.download = "erti-hoxha-cv.pdf";
-    link.click();
+    if (!fileExists) {
+      console.error("Cannot download: CV file does not exist");
+      return;
+    }
+    
+    try {
+      console.log("Downloading from:", siteConfig.cvPath);
+      const link = document.createElement("a");
+      link.href = siteConfig.cvPath;
+      link.download = "CV_ERTI_HOXHA.pdf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      console.log("Download initiated successfully");
+    } catch (error) {
+      console.error("Download failed:", error);
+    }
   };
 
   return (
@@ -76,15 +110,32 @@ export function CvModal({ open, onClose }: CvModalProps) {
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-muted">
               Get a copy of my resume with experience, education, and selected
-              projects. Replace the placeholder PDF in{" "}
-              <code className="rounded bg-surface px-1.5 py-0.5 text-xs font-mono text-foreground">
-                public/cv/
-              </code>{" "}
-              with your real file.
+              projects. 
             </p>
 
+            {isChecking && (
+              <p className="mt-2 text-sm text-blue-500">
+                Checking for CV file...
+              </p>
+            )}
+
+            {!isChecking && !fileExists && (
+              <div className="mt-3 rounded-lg bg-red-500/10 p-3">
+                <p className="text-sm text-red-500">
+                  ⚠️ CV file not found at: <code className="bg-red-500/20 px-1 rounded">{siteConfig.cvPath}</code>
+                </p>
+                <p className="text-xs text-red-400 mt-2">
+                  Please add your PDF to the <strong>public/cv/</strong> folder and ensure the filename matches your configuration.
+                </p>
+              </div>
+            )}
+
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button onClick={handleDownload} className="flex-1">
+              <Button 
+                onClick={handleDownload} 
+                className="flex-1"
+                disabled={!fileExists || isChecking}
+              >
                 <Download className="h-4 w-4" />
                 Download PDF
               </Button>

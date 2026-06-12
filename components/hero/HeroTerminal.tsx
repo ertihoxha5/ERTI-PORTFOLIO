@@ -8,7 +8,7 @@ const lines = [
   { prompt: "$", cmd: "cat role.txt", output: "founder @ mokaflux" },
   { prompt: "$", cmd: "ls ~/projects", output: "fluxboard  journeysync  mokaflux" },
   { prompt: "$", cmd: "git status", output: "on branch: shipping" },
-  { prompt: ">", cmd: "location", output: "pristina, kosovo 🇽🇰" },
+  { prompt: ">", cmd: "location", output: "prishtina, kosovo 🇽🇰" },
 ];
 
 export function HeroTerminal() {
@@ -52,7 +52,7 @@ export function HeroTerminal() {
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/70" />
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/70" />
         </div>
-        <span className="ml-1 text-[10px] text-muted-foreground">erti@pristina ~</span>
+        <span className="ml-1 text-[10px] text-muted-foreground">erti@prishtina ~</span>
       </div>
 
       <div className="space-y-2 p-4 min-h-[88px]">

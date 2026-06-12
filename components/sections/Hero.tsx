@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/Button";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import { siteConfig, stats } from "@/lib/data";
 
-function PristinaClock() {
+function PrishtinaClock() {
   const [time, setTime] = useState("");
 
   useEffect(() => {
@@ -72,7 +72,7 @@ export function Hero() {
         aria-hidden
       >
         <p className="hero-vertical-text text-[10px] font-bold uppercase tracking-[0.35em] text-muted-foreground/40">
-          Pristina · Kosovo · 2026
+          Prishtina · Kosovo · 2026
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export function Hero() {
                 </span>
                 Available for work
               </span>
-              <PristinaClock />
+              <PrishtinaClock />
             </motion.div>
 
             {/* Split headline */}
@@ -143,7 +143,7 @@ export function Hero() {
               className="mt-6 max-w-lg text-base leading-relaxed text-muted sm:text-lg"
             >
               I turn ideas into shipped software from{" "}
-              <span className="font-semibold text-foreground">Pristina</span> — founder
+              <span className="font-semibold text-foreground">Prishtina</span> — founder
               of MokaFlux, builder of Fluxboard, and engineer who cares about craft as
               much as code.
             </motion.p>

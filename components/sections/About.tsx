@@ -44,7 +44,7 @@ export function About() {
               className="absolute -left-8 top-1/2 -translate-y-1/2 font-mono text-[10px] uppercase tracking-[0.35em] text-muted-foreground/50 hero-vertical-text"
               aria-hidden
             >
-              Pristina · Kosovo
+              Prishtina · Kosovo
             </span>
             <PhotoFrame size="about" />
           </div>
@@ -64,7 +64,7 @@ export function About() {
               founder of <Highlight>MokaFlux</Highlight>, and Computer Science &amp;
               Engineering student at{" "}
               <Highlight>UBT — University for Business and Technology</Highlight> in
-              Pristina, Kosovo. I build products that solve real problems, not just
+              Prishtina, Kosovo. I build products that solve real problems, not just
               demos that look good in a portfolio.
             </p>
             <p>
