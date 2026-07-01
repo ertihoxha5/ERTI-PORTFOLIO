@@ -1,31 +1,14 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
-import { Toaster } from "sonner";
-import { Analytics } from "@vercel/analytics/next";
-import { AmbientBackground } from "@/components/ui/AmbientBackground";
-import { Footer } from "@/components/layout/Footer";
-import { Navbar } from "@/components/layout/Navbar";
-import { ScrollProgress } from "@/components/layout/ScrollProgress";
-import { ThemeProvider } from "@/components/layout/ThemeProvider";
-import { siteConfig } from "@/lib/data";
+import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-jakarta",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-});
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? siteConfig.url;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: siteConfig.title,
-    template: `%s · ${siteConfig.name}`,
+    template: `%s - ${siteConfig.name}`,
   },
   description: siteConfig.description,
   keywords: [
@@ -37,11 +20,38 @@ export const metadata: Metadata = {
     "Portfolio",
   ],
   authors: [{ name: siteConfig.name }],
+  creator: siteConfig.name,
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,
+    url: "/",
+    siteName: siteConfig.name,
     type: "website",
     locale: "en_US",
+    images: [
+      {
+        url: siteConfig.photoPath,
+        width: 800,
+        height: 800,
+        alt: `${siteConfig.name} portrait`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteConfig.title,
+    description: siteConfig.description,
+    images: [siteConfig.photoPath],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  other: {
+    "contact:email": siteConfig.email,
   },
 };
 
@@ -51,27 +61,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${jakarta.variable} ${jetbrainsMono.variable} font-sans antialiased`}
-      >
-        <ThemeProvider>
-          <AmbientBackground />
-          <ScrollProgress />
-          <Navbar />
-          <main className="relative z-10">{children}</main>
-          <Footer />
-          <Toaster
-            position="bottom-right"
-            toastOptions={{
-              className:
-                "border border-border bg-card text-foreground font-sans shadow-lg",
-            }}
-            richColors
-            closeButton
-          />
-          <Analytics />
-        </ThemeProvider>
+    <html lang="en">
+      <body className="font-sans antialiased">
+        {children}
       </body>
     </html>
   );

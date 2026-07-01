@@ -2,6 +2,10 @@
 
 Premium single-page portfolio for Erti Hoxha — Founder of MokaFlux, full-stack developer, and UBT student in Pristina, Kosovo.
 
+Contact email: [hi@ertihoxha.com](mailto:hi@ertihoxha.com)
+
+The contact section uses a direct `mailto:` link to open a new email addressed to `hi@ertihoxha.com`.
+
 ## Tech Stack
 
 - **Next.js 15** (App Router) + TypeScript
@@ -66,6 +70,16 @@ Edit `lib/data.ts` for:
 - Experience, education, certifications
 - Stats and navigation
 
+## Adding Blog Posts
+
+Add new posts in `lib/blogs.ts` by copying one object in the `blogs` array and updating:
+
+- `slug`, `title`, `description`, `category`, `date`, and `readingTime`
+- `coverImage`, using an image in `public/images/blogs/`
+- `tags`, `content`, and the starting `reactions` counts for `like`, `love`, and `smart`
+
+Each post automatically appears on `/blogs`, gets its own `/blogs/[slug]` page, and uses the Like/Love/Smart reaction buttons.
+
 ## Adding Project Screenshots
 
 1. Add images to `public/projects/` (e.g. `mokaflex.png`, `fluxboard.png`)
@@ -83,22 +97,6 @@ Edit `lib/data.ts` for:
 
 **Recommended:** 1200×800px, WebP or PNG, under 200KB
 
-## Connecting the Contact Form
-
-The form simulates submission. To connect a real backend:
-
-### Resend (recommended)
-
-```bash
-npm install resend
-```
-
-Create `app/api/contact/route.ts` and add `RESEND_API_KEY` to `.env.local`. See the previous README pattern or Resend docs.
-
-### Formspree / EmailJS
-
-Point the `onSubmit` handler in `components/sections/Contact.tsx` to your endpoint.
-
 ## Deploy to Vercel
 
 1. Push the repo to GitHub
@@ -109,11 +107,10 @@ Point the `onSubmit` handler in `components/sections/Contact.tsx` to your endpoi
 
 ## Before Going Live
 
-- [ ] Replace `erti.hoxha@example.com` with your real email
+- [x] Contact email set to `hi@ertihoxha.com`
 - [ ] Update GitHub and LinkedIn URLs
 - [ ] Add CV to `public/cv/erti-hoxha-cv.pdf`
 - [ ] Add project screenshots to `public/projects/`
-- [ ] Connect the contact form to a real service
 
 ---
 

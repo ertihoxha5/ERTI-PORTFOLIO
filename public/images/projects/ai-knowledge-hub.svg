@@ -1,0 +1,28 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="24" fill="#FFFFFF"/>
+  <rect x="72" y="76" width="1056" height="608" rx="20" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <rect x="112" y="124" width="244" height="512" rx="12" fill="#FFFFFF" stroke="#EAEAEA" stroke-width="2"/>
+  <rect x="396" y="124" width="692" height="512" rx="12" fill="#FFFFFF" stroke="#EAEAEA" stroke-width="2"/>
+  <text x="146" y="174" fill="#111111" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Knowledge</text>
+  <rect x="146" y="220" width="154" height="12" rx="6" fill="#0F766E"/>
+  <rect x="146" y="270" width="124" height="10" rx="5" fill="#666666" opacity="0.42"/>
+  <rect x="146" y="308" width="152" height="10" rx="5" fill="#666666" opacity="0.3"/>
+  <rect x="146" y="346" width="96" height="10" rx="5" fill="#666666" opacity="0.42"/>
+  <rect x="146" y="420" width="160" height="52" rx="8" fill="#E7F4F2" stroke="#CFE5E1"/>
+  <rect x="146" y="496" width="160" height="52" rx="8" fill="#FFFFFF" stroke="#EAEAEA"/>
+  <text x="438" y="174" fill="#111111" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">AI Knowledge Hub</text>
+  <rect x="438" y="218" width="588" height="58" rx="10" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <circle cx="474" cy="247" r="8" fill="#0F766E"/>
+  <rect x="500" y="239" width="270" height="14" rx="7" fill="#666666" opacity="0.35"/>
+  <rect x="438" y="326" width="270" height="118" rx="10" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <rect x="756" y="326" width="270" height="118" rx="10" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <rect x="438" y="488" width="270" height="118" rx="10" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <rect x="756" y="488" width="270" height="118" rx="10" fill="#FAFAFA" stroke="#EAEAEA" stroke-width="2"/>
+  <circle cx="573" cy="385" r="34" stroke="#0F766E" stroke-width="4"/>
+  <path d="M539 385H607M573 351V419" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M838 386C868 354 904 354 934 386C904 418 868 418 838 386Z" stroke="#0F766E" stroke-width="4"/>
+  <circle cx="886" cy="386" r="9" fill="#0F766E"/>
+  <rect x="486" y="536" width="184" height="12" rx="6" fill="#0F766E"/>
+  <rect x="486" y="568" width="132" height="10" rx="5" fill="#666666" opacity="0.35"/>
+  <path d="M832 548H954M832 578H922" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+</svg>
