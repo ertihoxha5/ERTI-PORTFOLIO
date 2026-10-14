@@ -1,117 +1,63 @@
-# Erti Hoxha — Portfolio
+# Erti Hoxha � portfolio
 
-Premium single-page portfolio for Erti Hoxha — Founder of MokaFlux, full-stack developer, and UBT student in Pristina, Kosovo.
+A white, green, and navy editorial portfolio built with Next.js App Router, TypeScript, Tailwind CSS, Geist, Lucide, and Framer Motion.
 
-Contact email: [hi@ertihoxha.com](mailto:hi@ertihoxha.com)
+## Development
 
-The contact section uses a direct `mailto:` link to open a new email addressed to `hi@ertihoxha.com`.
-
-## Tech Stack
-
-- **Next.js 15** (App Router) + TypeScript
-- **Tailwind CSS v4**
-- **Framer Motion** — scroll animations, modals, micro-interactions
-- **Lucide React** — icons
-- **Sonner** — toast notifications
-- **React Hook Form + Zod** — contact form validation
-
-## Run Locally
-
-```bash
+```sh
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+## Validation
 
-### Production Build
-
-```bash
+```sh
+npm run lint
+npx tsc --noEmit
 npm run build
 npm start
 ```
 
-## Folder Structure
+`scripts/verify-portfolio.mjs` runs browser checks for routes, metadata, eight responsive widths, mobile navigation, contact validation, reduced motion, and WCAG A/AA rules through axe. It uses locally installed Chrome. Set `PORTFOLIO_TEST_URL` to the running server URL (default `http://127.0.0.1:3111`).
 
-```
-ERTI-PORTFOLIO/
-├── app/
-│   ├── globals.css              # Theme tokens, utilities
-│   ├── layout.tsx               # Fonts, providers, shell
-│   └── page.tsx                 # Section composition
-├── components/
-│   ├── layout/                  # Navbar, Footer, Theme, ScrollProgress
-│   ├── sections/
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Experience.tsx       # Roles + UBT education
-│   │   ├── Work.tsx             # 6 featured projects + modals
-│   │   ├── OtherProjects.tsx    # Compact secondary grid
-│   │   ├── Certifications.tsx
-│   │   └── Contact.tsx
-│   └── ui/                      # Button, modals, cards, animations
-├── lib/
-│   ├── data.ts                  # ← All content lives here
-│   ├── types.ts
-│   ├── hooks.ts                 # Scroll spy, counters
-│   ├── animations.ts
-│   └── utils.ts
-└── public/
-    ├── cv/                      # Place CV PDF here
-    └── projects/                # Project screenshots
-```
+`PORTFOLIO_DIST_DIR` optionally isolates Next build output from another running development session. Use the same value when building and starting that instance.
 
-## Customize Content
+## Routes
 
-Edit `lib/data.ts` for:
+- `/` � hero, technologies, featured projects, about, journey, contact CTA
+- `/about` � personal introduction, approach, and existing downloadable CV
+- `/projects` � all projects
+- `/projects/[slug]` � five data-driven project pages
+- `/experience` � education and internships supported by the existing CV
+- `/blog` � honest unpublished-writing state
+- `/contact` � validated email preparation form
 
-- Personal info, social links, email
-- Projects, case studies, other projects
-- Experience, education, certifications
-- Stats and navigation
+Unknown project slugs return 404. Sitemap, robots, canonical metadata, structured Person data, favicon, and generated Open Graph image are included.
 
-## Adding Blog Posts
+## Content and assets
 
-Add new posts in `lib/blogs.ts` by copying one object in the `blogs` array and updating:
+- `lib/portfolio-projects.ts`: project content, technology, original source URLs, screenshot paths
+- `lib/experience.ts`: verified dates and roles from the CV
+- `lib/navigation.ts`: shared internal navigation
+- `lib/site.ts`: identity and contact URLs
+- `lib/blog.ts`: published writing only; currently empty
+- `components/home`: homepage sections
+- `components/ui`: shared visual primitives
+- `app/globals.css`: design tokens, layouts, breakpoints, motion, and accessibility overrides
+- `docs/content-inventory.md`: source audit and content provenance
 
-- `slug`, `title`, `description`, `category`, `date`, and `readingTime`
-- `coverImage`, using an image in `public/images/blogs/`
-- `tags`, `content`, and the starting `reactions` counts for `like`, `love`, and `smart`
+The original portraits, CV, and vector assets are preserved. The hero uses an optimized WebP derived from the existing real portrait. CampusLab Twin and Data Center Simulator visuals are captures of their existing local builds. FluxBoard, Me Lug�, and PetCare use explicitly labeled typographic previews while suitable project images are unavailable. No invented metrics, testimonials, articles, career dates, project results, or lessons learned are published.
 
-Each post automatically appears on `/blogs`, gets its own `/blogs/[slug]` page, and uses the Like/Love/Smart reaction buttons.
+## Contact behavior
 
-## Adding Project Screenshots
+The form validates name, email, subject, and message, then offers an encoded `mailto:` link and copy fallback. The visitor reviews and sends through their email app. No backend submission occurs, no message is stored, and no delivery claim is shown. Direct email remains available. A delivery service and server-side anti-abuse controls are needed if direct form sending is required later.
 
-1. Add images to `public/projects/` (e.g. `mokaflex.png`, `fluxboard.png`)
-2. Add the `image` field to each project in `lib/data.ts`:
+## Remaining content inputs
 
-```ts
-{
-  id: "mokaflex",
-  image: "/projects/mokaflex.png",
-  // ...
-}
-```
+- The reference mockup mentioned in the brief was not attached.
+- Me Lug� has only the user-supplied project name and category; its page intentionally stays short.
+- Add real FluxBoard/Me Lug�/PetCare screenshots and a more detailed Me Lug� case study when available.
+- Teaching organization and dates were not supplied; no dated teaching role is invented.
+- The current blog has no published posts. Add an article route and actual content before adding entries to `lib/blog.ts`.
 
-3. `ProjectCard.tsx` automatically renders screenshots when `image` is set
-
-**Recommended:** 1200×800px, WebP or PNG, under 200KB
-
-## Deploy to Vercel
-
-1. Push the repo to GitHub
-2. Import at [vercel.com](https://vercel.com) — Next.js is auto-detected
-3. Add environment variables (e.g. `RESEND_API_KEY`) in Project Settings
-4. Deploy — live at `https://your-project.vercel.app`
-5. Optional: add a custom domain in Vercel settings
-
-## Before Going Live
-
-- [x] Contact email set to `hi@ertihoxha.com`
-- [ ] Update GitHub and LinkedIn URLs
-- [ ] Add CV to `public/cv/erti-hoxha-cv.pdf`
-- [ ] Add project screenshots to `public/projects/`
-
----
-
-Crafted with care in Pristina, Kosovo.
+No deployment or Git commit is performed automatically.

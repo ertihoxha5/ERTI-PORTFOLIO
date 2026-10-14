@@ -1,0 +1,202 @@
+{
+  "title": "Erti Hoxha - Software Engineer",
+  "text": "Erti Hoxha\nHome\nAbout\nSkills\nProjects\nContact\n\nHi, I'm\n\nErti Hoxha\n\nComputer Science Student & Full-Stack Developer\n\nI build modern, user-friendly web applications with a focus on clear interfaces, reliable systems, performance, and clean code.\n\nView Projects\nContact Me\nPortrait of Erti Hoxha\nAbout Me\n\nI'm a computer science student focused on building scalable and intuitive web applications. I enjoy turning ideas into real products and solving problems through clean, efficient code.\n\nI care about user experience, maintainable architecture, and practical delivery. The goal is always the same: make the product easier to understand and easier to improve.\n\nSkills\nFrontend\nReact\nNext.js\nTypeScript\nTailwind CSS\nBackend\nNode.js\nExpress\nREST APIs\nDatabase\nPostgreSQL\nMongoDB\nTools\nGit\nDocker\nFeatured Projects\nView all projects\nDatacenter simulator\n\nA simulator for modeling datacenter layouts, load behavior, capacity limits, and operational tradeoffs in a clear visual workspace.\n\nReact\nTypeScript\nThree.js\nGitHub\nPetCare\n\nA pet care platform focused on organizing profiles, appointments, services, and care information in an easy-to-use experience.\n\nNext.js\nTypeScript\nNode.js\nGitHub\nFluxboard\n\nA Kanban-style productivity board designed to help organize tasks, manage workload, and keep project momentum visible.\n\nReact\nTypeScript\nTailwind CSS\nGitHub\nLet's Connect\n\nHave a project in mind or just want to say hi? Email me directly and I'll get back to you.\n\nhi@ertihoxha.com\n\n© 2026 Erti Hoxha. All rights reserved.",
+  "links": [
+    {
+      "text": "Erti Hoxha",
+      "href": "#home"
+    },
+    {
+      "text": "Home",
+      "href": "/#home"
+    },
+    {
+      "text": "About",
+      "href": "/#about"
+    },
+    {
+      "text": "Skills",
+      "href": "/#skills"
+    },
+    {
+      "text": "Projects",
+      "href": "/#projects"
+    },
+    {
+      "text": "Contact",
+      "href": "/#contact"
+    },
+    {
+      "text": "Home",
+      "href": "/#home"
+    },
+    {
+      "text": "About",
+      "href": "/#about"
+    },
+    {
+      "text": "Skills",
+      "href": "/#skills"
+    },
+    {
+      "text": "Projects",
+      "href": "/#projects"
+    },
+    {
+      "text": "Contact",
+      "href": "/#contact"
+    },
+    {
+      "text": "View Projects",
+      "href": "#projects"
+    },
+    {
+      "text": "Contact Me",
+      "href": "#contact"
+    },
+    {
+      "text": "",
+      "href": "https://github.com/ertihoxha5"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/in/erti-hoxha-0b8726281/"
+    },
+    {
+      "text": "",
+      "href": "mailto:hi@ertihoxha.com"
+    },
+    {
+      "text": "View all projects",
+      "href": "https://github.com/ertihoxha5"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/ertihoxha5/datacenter-simulator.git"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/ertihoxha5/PetCare.git"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/ertihoxha5/FluxBoard-The-Neural-Load-Kanban.git"
+    },
+    {
+      "text": "hi@ertihoxha.com",
+      "href": "mailto:hi@ertihoxha.com"
+    },
+    {
+      "text": "",
+      "href": "https://github.com/ertihoxha5"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/in/erti-hoxha-0b8726281/"
+    },
+    {
+      "text": "",
+      "href": "mailto:hi@ertihoxha.com"
+    },
+    {
+      "text": "",
+      "href": "#home"
+    }
+  ],
+  "images": [
+    {
+      "src": "/_next/image?url=%2Fphotos%2Fertihoxha.jpeg&w=3840&q=75",
+      "alt": "Erti Hoxha portrait"
+    }
+  ],
+  "metadata": [
+    {
+      "name": null,
+      "content": ""
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "description",
+      "content": "Software engineer building clear, reliable web products with React, TypeScript, Node.js, and secure backend systems."
+    },
+    {
+      "name": "author",
+      "content": "Erti Hoxha"
+    },
+    {
+      "name": "keywords",
+      "content": "Erti Hoxha,Full-Stack Developer,Pristina,Kosovo,Web Developer,Portfolio"
+    },
+    {
+      "name": "creator",
+      "content": "Erti Hoxha"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "contact:email",
+      "content": "hi@ertihoxha.com"
+    },
+    {
+      "name": "og:title",
+      "content": "Erti Hoxha - Software Engineer"
+    },
+    {
+      "name": "og:description",
+      "content": "Software engineer building clear, reliable web products with React, TypeScript, Node.js, and secure backend systems."
+    },
+    {
+      "name": "og:url",
+      "content": "https://erti-hoxha.dev"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Erti Hoxha"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:image",
+      "content": "https://erti-hoxha.dev/photos/ertihoxha.jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "800"
+    },
+    {
+      "name": "og:image:height",
+      "content": "800"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Erti Hoxha portrait"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Erti Hoxha - Software Engineer"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Software engineer building clear, reliable web products with React, TypeScript, Node.js, and secure backend systems."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://erti-hoxha.dev/photos/ertihoxha.jpeg"
+    }
+  ]
+}

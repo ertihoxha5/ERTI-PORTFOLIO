@@ -1,0 +1,18 @@
+﻿import { chromium } from '@playwright/test';
+const browser = await chromium.launch({channel:'chrome',headless:true});
+const page = await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto('http://localhost:3000',{waitUntil:'networkidle'});
+const section=page.locator('.ref-about');
+await section.scrollIntoViewIfNeeded();
+await page.waitForTimeout(700);
+await section.screenshot({path:'docs/about-office-desktop.png'});
+console.log('Desktop',await page.locator('.ref-office-image').evaluate(e=>({loaded:e.complete&&e.naturalWidth>0,fit:getComputedStyle(e).objectFit,frame:e.parentElement.getBoundingClientRect().width,image:e.getBoundingClientRect().width})));
+await page.setViewportSize({width:390,height:844});
+await section.scrollIntoViewIfNeeded();
+await section.screenshot({path:'docs/about-office-mobile.png'});
+console.log('Mobile overflow',await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
+await page.emulateMedia({reducedMotion:'reduce'});
+console.log('Reduced motion transition',await page.locator('.ref-office-image').evaluate(e=>getComputedStyle(e).transitionDuration));
+console.log('Browser errors',errors);
+await browser.close();

@@ -1,0 +1,9 @@
+
+DevTools listening on ws://127.0.0.1:9224/devtools/browser/4cfd9317-dcbf-447c-a849-6725208c6f99
+[42424:50440:0702/145541.157:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[42424:50440:0702/145541.231:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[42424:50440:0702/145541.234:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[42424:50440:0702/145610.555:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[42424:50440:0702/145707.123:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[42424:50440:0702/145850.074:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT

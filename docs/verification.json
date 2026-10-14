@@ -1,0 +1,20 @@
+{
+  "breakpoints": [],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "canonical": "https://ertihoxha.com"
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "viewport": 1440,
+      "violations": []
+    }
+  ],
+  "interactions": [],
+  "runtimeErrors": [],
+  "error": "/about: one primary heading\n\n2 !== 1\n"
+}

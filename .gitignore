@@ -13,6 +13,16 @@
 
 # next.js
 /.next/
+/.next-review/
+/.next-production/
+/.next-performance/
+/.tmp-*-profile/
+/portfolio-dev.log
+/portfolio-dev.err
+/portfolio-review.log
+/portfolio-review.err
+/portfolio-production.log
+/portfolio-production.err
 /out/
 
 # production
@@ -38,3 +48,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/.next-portrait-check/
+/.next-dev/
+/portfolio-recovery.log
+/portfolio-recovery.err
+/.next-dev-stale-*/

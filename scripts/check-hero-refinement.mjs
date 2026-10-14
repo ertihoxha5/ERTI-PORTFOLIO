@@ -1,0 +1,15 @@
+﻿import { chromium } from '@playwright/test';
+const browser = await chromium.launch({ channel:'chrome', headless:true });
+const page = await browser.newPage({ viewport:{width:1440,height:1050} });
+const errors=[];
+page.on('pageerror', error=>errors.push(error.message));
+await page.goto('http://localhost:3000', {waitUntil:'networkidle'});
+await page.screenshot({path:'docs/hero-refined-desktop.png'});
+console.log('Desktop:', await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth, portrait:document.querySelector('.ref-hero-stage .ref-portrait img').complete, stageOverflow:getComputedStyle(document.querySelector('.ref-hero-stage')).overflow})));
+await page.setViewportSize({width:390,height:844});
+await page.screenshot({path:'docs/hero-refined-mobile.png'});
+console.log('Mobile:', await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth})));
+await page.emulateMedia({reducedMotion:'reduce'});
+console.log('Reduced motion:', await page.locator('.ref-hero-shape').evaluate(el=>getComputedStyle(el).animationName));
+console.log('Browser errors:',errors);
+await browser.close();
